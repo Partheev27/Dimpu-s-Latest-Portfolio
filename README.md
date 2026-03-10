@@ -1,6 +1,6 @@
-# AstroZen - Personal Portfolio Website
+# Dimpu's Portfolio
 
-AstroZen is a minimalist, accessible and responsive portfolio template for your personal portfolio website. It is built with Astro and TailwindCSS.
+A personal portfolio website for Challagali Gnana Visharad. Built with Astro and TailwindCSS.
 
 ![zen-og](https://github.com/user-attachments/assets/7a72aaae-6652-4cd0-becc-8e6a3c224993)
 
@@ -23,8 +23,8 @@ AstroZen is a minimalist, accessible and responsive portfolio template for your 
 Clone this repository to your local machine using Git.
 
 ```scheme
-git clone https://github.com/immois/astro-zen.git
-cd astro-zen
+git clone https://github.com/YOUR_USERNAME/dimpu-portfolio.git
+cd dimpu-portfolio
 ```
 
 | Command        | Action                                       |
